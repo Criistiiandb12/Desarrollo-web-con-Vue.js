@@ -1,0 +1,7 @@
+
+[
+  { "id": 1, "nombre": "Juan Pérez", "email": "juan@email.com", "rol": "admin" },
+  { "id": 2, "nombre": "Ana Gómez", "email": "ana@email.com", "rol": "user" },
+  { "id": 3, "nombre": "Carlos Ruiz", "email": "carlos@email.com", "rol": "user" },
+  { "id": 4, "nombre": "Laura Torres", "email": "laura@email.com", "rol": "admin" }
+]
